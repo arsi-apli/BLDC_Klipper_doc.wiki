@@ -1,1 +1,1 @@
-# STM32F401 NUCLEO and Simple FOC Shield
+**Attention! A BLDC motor at the voltage specified by the manufacturer tends to reach high temperatures quickly. Therefore, it is necessary to use a regulated power supply or a regulated DC/DC voltage converter and start testing the motor from a much lower voltage. My motor is rated for 14.4V and I started from 5V. Although the implementation for NUCLEO allows power/current reduction, it is preferable to regulate the current with the source voltage, because power reduction via firmware reduces the resolution of PWM regulation.**
