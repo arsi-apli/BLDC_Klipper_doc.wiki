@@ -1,3 +1,26 @@
 Due to the fact that the timer used for PWM on some pins of the processor is used by Klipper it is necessary to modify the HW configuration of Simple FOC Shield.
 
 <img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/simplefoc.png?raw=true" width="50%" height="50%">
+
+After this change the following pins are used:
+| Signal  | Arduino  | PIN  |  Klipper |
+|:-:|:-:|:-:|:-:|
+| PWM A  | D3  | PD3  | 27  |
+| PWM B  | D5  | PD5  | 29  |
+| PWM C  | D6  | PD6  | 30  |
+| ENABLE | D8  |  PB0 | 8   |
+
+## printer.cfg
+
+**[stepper_x] or [stepper_y] or [stepper_z] or [extruder] or [manual_stepper]**
+
+enable_pin: PB0
+
+step_pin: PD3 #The value is ignored 
+
+dir_pin: PD5 #The value is ignored 
+
+full_steps_per_rotation: 2520 #for 12N14P, (14/2)*360=2520
+
+microsteps: 1
+
