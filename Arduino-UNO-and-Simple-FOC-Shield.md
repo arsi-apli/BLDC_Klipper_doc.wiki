@@ -28,7 +28,7 @@ microsteps: 1
 
 serial: /dev/ttyACM0
 
-baud: 115200
+baud: 250000
 
 restart_method: command
 
