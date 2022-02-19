@@ -1,6 +1,8 @@
 # Documentation for BLDC Motor support for Klipper firmware
 This is a modified version of the Klipper firmware that allows you to directly drive a BLDC Motor in an open loop configuration instead of a stepper motor.
 
+The code is based on this [idea](http://www.berryjam.eu/2015/04/driving-bldc-gimbals-at-super-slow-speeds-with-arduino/).
+
 Source code can be found [here](https://github.com/arsi-apli/klipper/tree/bldc_stepper)
 
 ## Supported boards:
