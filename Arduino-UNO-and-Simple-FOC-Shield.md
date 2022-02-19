@@ -35,6 +35,9 @@ baud: 250000
 restart_method: command
 
 ## How to build the firmware
+
+If the firmware has BLDC support enabled, the MCU can only drive BLDC motor because the code for the stepper motor is replaced by version that generates the BLDC PWM signals.
+
 `git clone https://github.com/arsi-apli/klipper.git`
 
 `git checkout bldc_stepper`
