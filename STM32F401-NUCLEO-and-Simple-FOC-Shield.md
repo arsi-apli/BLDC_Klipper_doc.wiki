@@ -3,6 +3,9 @@
 This implementation allows simultaneous control of up to three BLDC motors and configuration of the pins used to control the motor electronics. It is primarily designed for the Simple FOC Shield, but any board designed for BLDC motor control can be used. A list of boards can be found [here](https://docs.simplefoc.com/bldc_drivers).
 
 ## How to build the firmware
+
+If the firmware has BLDC support enabled, the MCU can only drive BLDC motors because the code for the stepper motor is replaced by version that generates the BLDC PWM signals.
+
 `git clone https://github.com/arsi-apli/klipper.git`
 
 `git checkout bldc_stepper`
