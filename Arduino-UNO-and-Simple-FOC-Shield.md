@@ -24,3 +24,14 @@ full_steps_per_rotation: 2520 #for 12N14P, (14/2)*360=2520
 
 microsteps: 1
 
+## How to build the firmware
+`git clone https://github.com/arsi-apli/klipper.git`
+
+`git checkout bldc_stepper`
+
+`make menuconfig`
+
+`make`
+
+`make flash FLASH_DEVICE=/dev/ttyACM0`
+
