@@ -5,9 +5,9 @@ Source code can be found [here](https://github.com/arsi-apli/klipper/tree/bldc_s
 
 Supported boards:
 
-[Arduino UNO](https://github.com/arsi-apli/BLDC_Klipper_doc/wiki/Arduino-UNO-and-Simple-FOC-Shield)
+[Arduino UNO](https://github.com/arsi-apli/BLDC_Klipper_doc/wiki/Arduino-UNO-and-Simple-FOC-Shield) - Hardcoded pins, one bldc motor
 
-[STM32F401 NUCLEO](https://github.com/arsi-apli/BLDC_Klipper_doc/wiki/STM32F401-NUCLEO-and-Simple-FOC-Shield)
+[STM32F401 NUCLEO](https://github.com/arsi-apli/BLDC_Klipper_doc/wiki/STM32F401-NUCLEO-and-Simple-FOC-Shield)  - fully customizable pin configuration, up to three motors, holding power
 
 To add support to a different version of the Klipper firmware, copy these files to your version:
 
