@@ -3,7 +3,7 @@ This is a modified version of the Klipper firmware that allows you to directly d
 
 Source code can be found [here](https://github.com/arsi-apli/klipper/tree/bldc_stepper)
 
-Supported boards:
+## Supported boards:
 
 [Arduino UNO](https://github.com/arsi-apli/BLDC_Klipper_doc/wiki/Arduino-UNO-and-Simple-FOC-Shield) - Hardcoded pins, one bldc motor
 
