@@ -11,7 +11,7 @@ This implementation allows simultaneous control of up to three BLDC motors and c
 
 <img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/menuconfig_1.png?raw=true" width="80%" height="80%">
 
-If the command queue for the motor is empty, the motor power is reduced to the holding power
+If the command queue for the motor is empty, the motor power is reduced to the holding power..
 
 <img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/menuconfig_2.png?raw=true" width="80%" height="80%">
 
