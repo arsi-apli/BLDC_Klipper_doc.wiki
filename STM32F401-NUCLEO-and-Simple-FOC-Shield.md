@@ -16,3 +16,25 @@ This implementation allows simultaneous control of up to three BLDC motors and c
 `make`
 
 `make stlinkflash` To use it you need to install https://github.com/stlink-org/stlink
+
+## printer.cfg
+
+**[stepper_x] or [stepper_y] or [stepper_z] or [extruder] or [manual_stepper]**
+
+enable_pin: PA9 #Enable pin for the BLDC board
+
+step_pin: PB3 #The same pin as was entered via menuconfig for PWM A. The pin is used to assign the correct BLDC motor, as up to three can be connected.
+
+dir_pin: PD5 #The value is ignored 
+
+full_steps_per_rotation: 2520 #for 12N14P, (14/2)*360=2520
+
+microsteps: 1
+
+**[mcu]**
+
+serial: /dev/ttyACM0
+
+baud: 115200
+
+restart_method: command
