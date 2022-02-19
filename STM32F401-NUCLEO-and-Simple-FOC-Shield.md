@@ -9,7 +9,9 @@ This implementation allows simultaneous control of up to three BLDC motors and c
 
 `make menuconfig`
 
-<img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/menuconfig_avr.png?raw=true" width="80%" height="80%">
+<img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/menuconfig_1.png?raw=true" width="80%" height="80%">
+
+<img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/menuconfig_2.png?raw=true" width="80%" height="80%">
 
 `make`
 
