@@ -31,6 +31,8 @@ microsteps: 1
 
 `make menuconfig`
 
+<img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/menuconfig_avr.png?raw=true" width="80%" height="80%">
+
 `make`
 
 `make flash FLASH_DEVICE=/dev/ttyACM0`
