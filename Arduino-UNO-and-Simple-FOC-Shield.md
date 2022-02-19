@@ -24,6 +24,14 @@ full_steps_per_rotation: 2520 #for 12N14P, (14/2)*360=2520
 
 microsteps: 1
 
+**[mcu]**
+
+serial: /dev/ttyACM0
+
+baud: 115200
+
+restart_method: command
+
 ## How to build the firmware
 `git clone https://github.com/arsi-apli/klipper.git`
 
