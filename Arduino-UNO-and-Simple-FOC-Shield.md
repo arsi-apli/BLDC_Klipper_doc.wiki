@@ -1,3 +1,5 @@
+**Attention! A BLDC motor at the voltage specified by the manufacturer tends to reach high temperatures quickly. Therefore, it is necessary to use a regulated power supply or a regulated DC/DC voltage converter and start testing the motor from a much lower voltage. My motor is rated for 14.4V and I started from 5V.**
+
 Due to the fact that the timer used for PWM on some pins of the processor is used by Klipper it is necessary to modify the HW configuration of Simple FOC Shield. The pins are hardcoded in the MCU firmware.
 
 <img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/simplefoc.png?raw=true" width="50%" height="50%">
