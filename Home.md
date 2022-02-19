@@ -9,7 +9,7 @@ Supported boards:
 
 [STM32F401 NUCLEO](https://github.com/arsi-apli/BLDC_Klipper_doc/wiki/STM32F401-NUCLEO-and-Simple-FOC-Shield)  - fully customizable pin configuration, up to three motors, holding power
 
-To add support to a different version of the Klipper firmware, copy these files to your version:
+## To add support to a different version of the Klipper firmware, copy these files to your version:
 
 **Arduino UNO** 
 
