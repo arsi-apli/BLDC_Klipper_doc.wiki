@@ -29,3 +29,5 @@ src/stm32/Makefile
 
 src/stm32/bldc_stepper.c
 
+src/stm32/hard_pwm.c
+
