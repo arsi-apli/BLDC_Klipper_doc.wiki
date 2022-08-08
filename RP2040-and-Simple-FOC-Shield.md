@@ -4,7 +4,7 @@ This implementation allows configuration of the pins used to control the motor e
 
 ## How to build the firmware
 
-If the firmware has BLDC support enabled, the MCU can only drive BLDC motors because the code for the stepper motor is replaced by version that generates the BLDC PWM signals. PWM frequency is 19.691kHz
+If the firmware has BLDC support enabled, the MCU can only drive BLDC motors because the code for the stepper motor is replaced by version that generates the BLDC PWM signals. PWM frequency is 19.691kHz.
 
 `git clone https://github.com/arsi-apli/klipper.git`
 
