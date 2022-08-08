@@ -20,17 +20,17 @@ If the command queue for the motor is empty, the motor power is reduced to the h
 
 `make`
 
-`make stlinkflash` To use it you need to install https://github.com/stlink-org/stlink
+`make flash FLASH_DEVICE=/dev/ttyACM0` 
 
 ## printer.cfg
 
 **[stepper_x] or [stepper_y] or [stepper_z] or [extruder] or [manual_stepper]**
 
-enable_pin: PA9 #Enable pin for the BLDC board
+enable_pin: gpio3 #Enable pin for the BLDC board
 
-step_pin: PB3 #The same pin as was entered via menuconfig for PWM A. The pin is used to assign the correct BLDC motor, as up to three can be connected.
+step_pin: gpio0 #The same pin as was entered via menuconfig for PWM A. The pin is used to assign the correct BLDC motor, as up to three can be connected.
 
-dir_pin: PD5 #The value is ignored 
+dir_pin: gpio4 #The value is ignored 
 
 full_steps_per_rotation: 2520 #for 12N14P, (14/2)*360=2520
 
