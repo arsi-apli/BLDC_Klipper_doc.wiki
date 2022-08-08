@@ -11,6 +11,8 @@ Source code can be found [here](https://github.com/arsi-apli/klipper/tree/bldc_s
 
 [STM32F401 NUCLEO](https://github.com/arsi-apli/BLDC_Klipper_doc/wiki/STM32F401-NUCLEO-and-Simple-FOC-Shield)  - fully customizable pin configuration, up to three motors, holding power
 
+[Raspberry Pi Pico](https://github.com/arsi-apli/BLDC_Klipper_doc/wiki/RP204-and-Simple-FOC-Shield)  - fully customizable pin configuration,  holding power
+
 ## To add support to a different version of the Klipper firmware, copy these files to your version:
 
 **Arduino UNO** 
