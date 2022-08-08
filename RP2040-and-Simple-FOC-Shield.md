@@ -21,7 +21,7 @@ If the command queue for the motor is empty, the motor power is reduced to the h
 `make`
 
 `make flash FLASH_DEVICE=/dev/ttyACM0` 
-_For the first flash, you need to copy the ./out/klipper.uf2 file to the RPI Pico mass storage device_
+_For the first flash, you need to copy the ./out/klipper.uf2 file to the RPI Pico mass storage device manually._
 
 ## printer.cfg
 
