@@ -12,11 +12,11 @@ If the firmware has BLDC support enabled, the MCU can only drive BLDC motors bec
 
 `make menuconfig`
 
-<img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/menuconfig_1.png?raw=true" width="80%" height="80%">
+<img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/rp204-menuconfig_1.png?raw=true" width="80%" height="80%">
 
 If the command queue for the motor is empty, the motor power is reduced to the holding power..
 
-<img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/menuconfig_2.png?raw=true" width="80%" height="80%">
+<img src="https://github.com/arsi-apli/BLDC_Klipper_doc/blob/main/rp204-menuconfig_2.png?raw=true" width="80%" height="80%">
 
 `make`
 
